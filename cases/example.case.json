@@ -1,0 +1,27 @@
+{
+  "case_name": "example",
+  "person": {
+    "full_name": "Jane Q. Motorist",
+    "address_lines": ["123 Example Street", "Anytown, NY 00000"],
+    "email": "jane@example.com",
+    "phone": ""
+  },
+  "vehicle": { "plate": "ABC1234", "plate_state": "NY" },
+  "collector": {
+    "name": "Example Collections, Inc.",
+    "address_lines": ["1 Collector Way, Suite 100", "Somewhere, NY 00000"],
+    "notice_date": "2026-01-05",
+    "received_date": null,
+    "total_due": "300.00"
+  },
+  "court": {
+    "name": "Justice Court, Village of Example",
+    "address_lines": ["10 Court Plaza", "Somewhere, NY 00000"],
+    "phone": "555-000-0000"
+  },
+  "summonses": [
+    { "number": "E 000000000001", "issue_date": "2025-10-01", "fine": "75.00", "penalty": "75.00", "due": "150.00" },
+    { "number": "E 000000000002", "issue_date": "2025-10-01", "fine": "75.00", "penalty": "75.00", "due": "150.00" }
+  ],
+  "letter_date": null
+}

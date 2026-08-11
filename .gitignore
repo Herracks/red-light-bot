@@ -1,0 +1,8 @@
+# Real case files contain PII (name, address, plate) -- keep them out of a public repo.
+cases/*.local.json
+
+# Generated letters contain the same PII.
+out/
+*.pdf
+
+__pycache__/

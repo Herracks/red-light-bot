@@ -1,0 +1,75 @@
+# Collection-notice playbook (NY parking / red-light tickets)
+
+What to do when a debt collector sends a notice about old parking or camera tickets.
+Written for New York village/town justice court tickets; adapt as needed.
+
+## Step 0 — Verify the notice is real
+
+Collection-notice scams are common. Before anything else:
+
+- Look up the collection agency independently (BBB, state records) — don't trust the
+  phone number or URL on the notice alone.
+- Confirm the payment site is one the court actually uses (for NY village courts,
+  `parkingticketassist.com` is a real authorized portal; payments run through GovPayNet).
+- Call the **court** (number from the court's own website, not the notice) and ask
+  whether the summons numbers exist and whether the agency collects for them.
+- Real FDCPA-style notices state your 30-day right to dispute. A "notice" with no
+  dispute language, gift-card payment options, or pressure to pay by phone today is
+  a scam flag.
+
+## Step 1 — The 30-day clock (dispute + validation demand)
+
+You have **30 days from receiving the notice** to dispute in writing. A timely written
+dispute obligates the collector to stop collecting until it mails you verification.
+
+- Generate `collector_dispute_letter.md` with `generate_letters.py`.
+- Mail it **certified, return receipt requested**. Keep the receipt and a copy.
+- Do not call. Phone calls create no record and collectors are trained for them.
+- The letter demands: itemized amounts + legal authority for each penalty, copies of
+  the original tickets, any judgment, proof of required notice, and the original
+  creditor's identity.
+
+Caveat: courts are split on whether municipal fines are "debts" under the FDCPA
+(15 U.S.C. § 1692g), since they don't arise from a consumer transaction. The letter
+therefore also invokes the collector's *own notice language*, which promises the same
+validation rights regardless.
+
+## Step 2 — Go around the collector, to the court
+
+The collector is just a middleman; the court owns the tickets. Send
+`court_records_request.md` (or show up in person — often faster) to get:
+
+- copies of each summons — check the date, time, location, and whether the
+  vehicle/plate is actually yours;
+- disposition status — whether default convictions/judgments were entered;
+- the penalty math and its authority;
+- the procedure to **vacate a default** and be heard (village courts commonly let you
+  appear, vacate the default, and plead not guilty or negotiate).
+
+## Step 3 — Decide with the records in hand
+
+- **Wrong plate / not your vehicle / never there:** fight. The summons copies are
+  your evidence either way.
+- **Tickets are yours:** appearing before the judge frequently gets penalties (often
+  2–3× the base fine) reduced or waived, especially on a first offense or if notices
+  went astray. Villages also run periodic amnesty programs — ask.
+- **Just want it over:** pay the court directly — certified check or money order with
+  summons numbers and plate written on it, or the court's authorized online portal.
+  Courts typically refuse personal checks at this stage.
+
+## What not to do
+
+- **Don't ignore it.** Unanswered NY tickets escalate: scofflaw designation, DMV
+  registration renewal denial/suspension, growing penalties — and some village courts
+  (Hempstead included) warn of arrest warrants for unresolved summonses.
+- **Don't pay the collector by phone or personal check.** Pay the court, traceably,
+  if you pay at all.
+- **Don't admit or promise anything** in writing or by phone while disputing.
+- **Don't miss the 30-day window.** A late dispute still has practical value, but the
+  statutory stop-collection lever is strongest inside 30 days.
+
+## If the collector misbehaves
+
+Harassment, false threats, or refusing to verify: complaints go to the CFPB
+(consumerfinance.gov/complaint), the NY Attorney General, and — for NYC residents —
+NYC DCWP, which licenses collectors operating on NYC consumers.
