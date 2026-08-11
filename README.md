@@ -7,10 +7,16 @@ letters:
 - **`collector_dispute_letter.md`** — a written dispute + validation demand to the
   collection agency. Sent within 30 days of receiving a collection notice, it forces
   the collector to stop and produce verification of the debt (itemized amounts, copies
-  of the original tickets, any judgment) before collecting further.
-- **`court_records_request.md`** — a records request to the local court that issued the
-  tickets: copies of each summons, disposition status, penalty itemization, and the
-  procedure to vacate a default / be heard.
+  of the original tickets, any judgment) before collecting further. With the
+  `nyc_consumer` option it also demands the collector's NYC DCWP license number.
+- **`court_vacate_and_plea.md`** — the counterattack: asks the court to vacate any
+  default convictions, enter not-guilty pleas, schedule a hearing, recall the case
+  from the collector, and hold any scofflaw/DMV referral pending disposition.
+- **`court_records_request.md`** — a milder court letter: records and status only,
+  without the vacate/plea application.
+- **`village_foil_request.md`** — a NY Freedom of Information Law request to the
+  village for the tickets, proof any notices were actually mailed, the legally
+  adopted penalty schedule, and the village's contract with the collector.
 
 ## ⚠️ Privacy
 
@@ -32,6 +38,21 @@ Output lands in `out/<case_name>/` as markdown and (with `--pdf`, requires
 
 Then: print, sign, and mail the collector letter **certified mail, return receipt
 requested**, and keep copies of everything.
+
+### Case file knobs
+
+- `"templates": ["collector_dispute_letter", "court_vacate_and_plea", ...]` — render
+  only these; omit to render every template (ones missing required fields are skipped).
+- `"village": {...}` — required for the FOIL request.
+- `"options"`:
+  - `"nyc_consumer": true` — add the NYC DCWP license demand to the collector letter;
+  - `"dcwp_license_not_found": true` — additionally state that no DCWP license appears
+    in NYC's public registry (verify first: search the
+    [Legally Operating Businesses](https://data.cityofnewyork.us/Business/Legally-Operating-Businesses/w7w3-xahh)
+    dataset);
+  - `"no_notice": true` — **only if actually true**, state in the court letter that you
+    never received the tickets or any notice before the collection letter. It
+    strengthens the vacate application, but never assert it falsely to a court.
 
 ## The playbook
 

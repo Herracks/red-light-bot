@@ -10,7 +10,6 @@ personal information -- name them *.local.json so git ignores them.
 import argparse
 import json
 import re
-import sys
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
@@ -66,6 +65,44 @@ def build_context(case):
     if person.get("phone"):
         contact.append(f"by phone at {person['phone']}")
     ctx["contact_suffix"] = (", or " + ", or ".join(contact)) if contact else ""
+
+    village = case.get("village")
+    if village:
+        ctx["village.name"] = village["name"]
+        ctx["village.address_block"] = address_block(village["name"], village["address_lines"])
+
+    opts = case.get("options", {})
+
+    ctx["dcwp_paragraph"] = ""
+    if opts.get("nyc_consumer"):
+        para = (
+            "I am a resident of New York City. New York City requires any agency collecting or "
+            "attempting to collect debts from New York City residents to hold a debt collection "
+            "agency license issued by the NYC Department of Consumer and Worker Protection, even "
+            "if the agency is located outside the City (N.Y.C. Admin. Code § 20-490). State in "
+            "writing the DCWP license number under which you direct collection activity at New "
+            "York City residents."
+        )
+        if opts.get("dcwp_license_not_found"):
+            para += (
+                " I note that I was unable to locate any DCWP debt collection agency license "
+                f"for {collector['name']} in the City's public license records."
+            )
+        ctx["dcwp_paragraph"] = para
+
+    ctx["no_notice_paragraph"] = ""
+    if opts.get("no_notice"):
+        ctx["no_notice_paragraph"] = (
+            "I did not receive these summonses, and I received no notice of them, of any "
+            "penalties, or of any default, until the collection notice described above. On "
+            "that basis I respectfully ask that any default conviction or judgment be vacated "
+            "for lack of the required notice."
+        )
+
+    ctx["foil_delivery_sentence"] = (
+        f"Where possible, please provide records electronically to {person['email']}."
+        if person.get("email") else ""
+    )
     return ctx
 
 
@@ -76,7 +113,7 @@ def render(template_text, ctx):
     def sub(m):
         key = m.group(1)
         if key not in ctx:
-            sys.exit(f"error: template placeholder {{{{{key}}}}} has no value in the case file")
+            raise KeyError(key)
         return ctx[key]
     return PLACEHOLDER.sub(sub, template_text)
 
@@ -166,8 +203,15 @@ def main():
     out_dir = Path(args.out) / case.get("case_name", "case")
     out_dir.mkdir(parents=True, exist_ok=True)
 
+    wanted = case.get("templates")
     for tmpl in sorted(TEMPLATE_DIR.glob("*.md")):
-        text = render(tmpl.read_text(), ctx)
+        if wanted and tmpl.stem not in wanted:
+            continue
+        try:
+            text = render(tmpl.read_text(), ctx)
+        except KeyError as e:
+            print(f"skipped {tmpl.name} (case file has no value for {{{{{e.args[0]}}}}})")
+            continue
         md_path = out_dir / tmpl.name
         md_path.write_text(text)
         print(f"wrote {md_path}")

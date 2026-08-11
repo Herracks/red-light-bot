@@ -14,7 +14,7 @@
 
 To whom it may concern:
 
-I received your collection notice dated {{collector.notice_date_long}} regarding the summonses listed above. I dispute the validity of this alleged debt in its entirety, including each listed summons and every fine and penalty claimed. This dispute is made within 30 days of my receipt of your notice.
+I received your collection notice dated {{collector.notice_date_long}} regarding the summonses listed above. I dispute the validity of this alleged debt in its entirety, including each listed summons and every fine, penalty, and fee claimed. This dispute is made within 30 days of my receipt of your notice. I do not intend to pay any amount claimed unless and until it is verified as accurate and lawfully owed.
 
 As provided in your notice, and to the extent 15 U.S.C. § 1692g and N.Y. General Business Law article 29-H apply, I request that you obtain and mail to me, at the address above:
 
@@ -26,9 +26,13 @@ As provided in your notice, and to the extent 15 U.S.C. § 1692g and N.Y. Genera
 
 Consistent with your notice and 15 U.S.C. § 1692g(b), suspend all collection activity on this account until you have mailed me the verification requested above.
 
-Please direct all future communications regarding this matter to me in writing at the address above.
+{{dcwp_paragraph}}
 
-This letter is not an acknowledgment that I owe the amounts claimed, a promise to pay, or a waiver of any right or defense, all of which I expressly reserve.
+If you have furnished or furnish information about this account to any consumer reporting agency, you must report the account as disputed (15 U.S.C. § 1692e(8)), and you must notify me of any such furnishing.
+
+Do not contact me by telephone about this matter; I do not consent to telephone calls, including automated or prerecorded calls, at any number. Direct all communications regarding this matter to me in writing at the address above.
+
+This letter is not an acknowledgment that I owe the amounts claimed, a promise to pay, or a waiver of any right or defense, all of which I expressly reserve, including under the Fair Debt Collection Practices Act and New York law.
 
 Sincerely,
 

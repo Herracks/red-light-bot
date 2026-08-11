@@ -57,6 +57,33 @@ The collector is just a middleman; the court owns the tickets. Send
   summons numbers and plate written on it, or the court's authorized online portal.
   Courts typically refuse personal checks at this stage.
 
+## Maximum dispute (the "I'm not paying these people" track)
+
+If the goal is to concede nothing and make every party prove every step, run all
+three fronts at once:
+
+1. **Collector** — `collector_dispute_letter.md` with `nyc_consumer` (and, if
+   verified, `dcwp_license_not_found`): full dispute, verification demand,
+   stop-collection demand, license demand, written-only contact, report-as-disputed.
+   Certified mail. The collector now owns a file it must document or drop.
+2. **Court** — `court_vacate_and_plea.md`: vacate the defaults, plead not guilty,
+   demand a hearing, ask the court to recall the case from the collector and hold any
+   DMV/scofflaw referral. This attacks the *penalties* (usually the bulk of the
+   balance) and puts the burden of proof back on the village.
+3. **Village** — `village_foil_request.md`: FOIL has a statutory clock (5-business-day
+   acknowledgment). If the village can't produce proof it mailed the required notices,
+   that's the core of the vacate application; if it can't produce a legally adopted
+   penalty schedule, the penalties themselves are attackable.
+
+Then hold `docs/escalation.md` in reserve: any misstep by the collector becomes a
+CFPB / NY AG / DCWP / DFS complaint.
+
+Honest expectations: disputing doesn't erase valid tickets. The realistic wins are
+dismissal (bad service/notice, wrong vehicle, missing records) or a big cut (penalties
+vacated, base fines negotiated). The track above maximizes both chances while keeping
+you out of scofflaw/warrant territory, because the matter becomes *actively contested*
+instead of *ignored*.
+
 ## What not to do
 
 - **Don't ignore it.** Unanswered NY tickets escalate: scofflaw designation, DMV

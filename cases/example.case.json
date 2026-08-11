@@ -19,9 +19,19 @@
     "address_lines": ["10 Court Plaza", "Somewhere, NY 00000"],
     "phone": "555-000-0000"
   },
+  "village": {
+    "name": "Incorporated Village of Example",
+    "address_lines": ["10 Court Plaza", "Somewhere, NY 00000"]
+  },
   "summonses": [
     { "number": "E 000000000001", "issue_date": "2025-10-01", "fine": "75.00", "penalty": "75.00", "due": "150.00" },
     { "number": "E 000000000002", "issue_date": "2025-10-01", "fine": "75.00", "penalty": "75.00", "due": "150.00" }
   ],
+  "options": {
+    "nyc_consumer": false,
+    "dcwp_license_not_found": false,
+    "no_notice": false
+  },
+  "templates": null,
   "letter_date": null
 }
