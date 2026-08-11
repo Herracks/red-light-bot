@@ -11,6 +11,8 @@ Dear Clerk of the Court:
 
 I recently learned — from a collection notice sent by {{collector.name}}, dated {{collector.notice_date_long}}, claiming ${{collector.total_due}} — that the summonses listed above, issued {{summons_issue_dates}}, are outstanding against me. I deny the violations charged and I want these matters heard.
 
+{{ownership_paragraph}}
+
 {{no_notice_paragraph}}
 
 Accordingly, I respectfully request that the Court:

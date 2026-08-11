@@ -103,6 +103,10 @@ def build_context(case):
         f"Where possible, please provide records electronically to {person['email']}."
         if person.get("email") else ""
     )
+
+    # Free-text statement that the vehicle was not yours / not in your possession,
+    # folded into the collector and court letters. Keep it strictly factual.
+    ctx["ownership_paragraph"] = case.get("ownership_statement") or ""
     return ctx
 
 

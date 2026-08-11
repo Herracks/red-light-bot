@@ -84,6 +84,40 @@ vacated, base fines negotiated). The track above maximizes both chances while ke
 you out of scofflaw/warrant territory, because the matter becomes *actively contested*
 instead of *ignored*.
 
+## When the car is gone — the ownership defense
+
+Parking liability follows the **registrant of record on the violation date** — not
+whoever holds the registration today, and not where the car physically is. A crashed,
+sold, or stolen car keeps generating tickets in your name if the plates were never
+surrendered or transferred. The defense is documentary:
+
+1. **Pull the plate's registration abstract** — NY DMV
+   [Records Request Navigator](https://dmv.ny.gov/dmv-records/records-request-navigator)
+   online, or
+   [form MV-15](https://dmv.ny.gov/records/get-a-vehicle-registration-or-title-record-abstract)
+   by mail. It shows who the plate's registrant was on the violation date and when the
+   registration ended.
+   - Registration ended **before** the violation date → complete defense. Attach the
+     abstract to the court letter: the summonses were issued against a vehicle that
+     wasn't yours.
+   - Registration still yours on the violation date → pivot to equities: the vehicle
+     was wrecked, stolen, or out of your possession. Gather the evidence below and ask
+     for dismissal or penalty relief.
+2. **Prove what happened to the car**: police/crash report
+   ([DMV crash-report ordering](https://dmv.ny.gov/records/order-and-access-motor-vehicle-crash-accident-reports),
+   or the [NYPD Collision Report Portal](https://collisionreport.nypdonline.org/) for
+   NYC; MTA Bridges & Tunnels police for incidents on their crossings), insurance
+   total-loss letter, salvage/junk title transfer (MV-907A), tow or impound records.
+3. **Stolen vehicle or plates**: the police report and its date are the defense —
+   courts routinely dismiss tickets issued while a vehicle was reported stolen.
+4. **Close the loop**: if the plates were never surrendered, surrender them now (or
+   report them lost/stolen) and keep the FS-6 receipt — that stops future tickets
+   from landing on you.
+
+Set `ownership_statement` in the case file to fold this into the collector and court
+letters; attach the documents once you have them. Keep the statement strictly factual
+— it goes to a court.
+
 ## What not to do
 
 - **Don't ignore it.** Unanswered NY tickets escalate: scofflaw designation, DMV
