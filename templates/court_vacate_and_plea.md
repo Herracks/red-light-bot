@@ -20,8 +20,9 @@ Accordingly, I respectfully request that the Court:
 1. Vacate any default conviction or judgment entered on each of the summonses listed above, so that each may be determined on the merits;
 2. Accept this letter as my plea of NOT GUILTY to each summons or, if the Court requires a particular form or a personal appearance to enter that plea, advise me of the procedure;
 3. Schedule these matters for a hearing or conference and notify me of the date;
-4. Direct {{collector.name}} to suspend collection activity on these summonses, and recall them from collection, while they are pending before the Court; and
-5. Hold in abeyance, or withdraw, any scofflaw designation or referral to the Department of Motor Vehicles pending disposition.
+4. Direct {{collector.name}} to suspend collection activity on these summonses, and recall them from collection, while they are pending before the Court;
+5. Hold in abeyance, or withdraw, any scofflaw designation or referral to the Department of Motor Vehicles pending disposition; and
+6. In the alternative, if any violation is sustained, reduce or waive the added penalties — ${{penalty_total}} on top of ${{fine_total}} in base fines — in light of the circumstances described in this letter.
 
 I also request the following records relating to each summons: a copy (front and back); its current status and disposition, including the date and amount of any default conviction or judgment; and an itemization of all penalties added, together with the authority under which each penalty was imposed.
 

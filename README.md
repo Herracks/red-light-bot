@@ -44,8 +44,11 @@ requested**, and keep copies of everything.
 - `"templates": ["collector_dispute_letter", "court_vacate_and_plea", ...]` — render
   only these; omit to render every template (ones missing required fields are skipped).
 - `"ownership_statement": "..."` — a strictly factual statement (it goes to a court)
-  that the vehicle wasn't yours or wasn't in your possession; folded into the
-  collector and court letters. See "When the car is gone" in the playbook.
+  about the vehicle: that it wasn't yours on the violation date, or what happened to
+  it since (sold, crashed, stolen). Be precise about timing — if the vehicle was
+  yours when the tickets issued, say events happened *after*; never imply a
+  wasn't-mine defense you don't have. Folded into the collector and court letters.
+  See "When the car is gone" in the playbook.
 - `"village": {...}` — required for the FOIL request.
 - `"options"`:
   - `"nyc_consumer": true` — add the NYC DCWP license demand to the collector letter;

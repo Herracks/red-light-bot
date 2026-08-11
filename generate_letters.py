@@ -57,6 +57,8 @@ def build_context(case):
         "letter_date_long": long_date(case.get("letter_date") or date.today().isoformat()),
         "summons_numbers": ", ".join(s["number"] for s in summonses),
         "summons_issue_dates": ", ".join(sorted({long_date(s["issue_date"]) for s in summonses})),
+        "fine_total": f"{sum(float(s['fine'].replace(',', '')) for s in summonses):,.2f}",
+        "penalty_total": f"{sum(float(s['penalty'].replace(',', '')) for s in summonses):,.2f}",
     }
 
     contact = []
